@@ -1,6 +1,8 @@
 # Xcode 文档翻译器
 
 一个不修改 Xcode 本体的 macOS 菜单栏工具。它读取当前 Xcode Developer Documentation 页面，调用 macOS 系统端侧翻译生成所选语言的译文，并保留原文的标题层级、段落、列表、表格、链接、图片和代码样式。
+## 预览
+<img width="2560" height="1440" alt="截屏2026-07-30 13 33 43" src="https://github.com/user-attachments/assets/fa908a0d-926b-4bcb-b028-a00a0ceaa7b6" />
 
 ## 使用
 
